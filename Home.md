@@ -63,10 +63,7 @@
 | 8. | It should be ready within 2-3 months. |
 
 ### Problem definition version 1.2 :- 
- Design a automatic mixing machine, which is able to do accurate and hygienic mixing process, it
- should be portable and user friendly. Machine must not exceed the volume of 8 cubic feet, should 
- be able to give food of 1-2 plates per minute, budget to build should not exceed Rs.3000 and it
- should work for 2-3 hours continuously.
+ 
 
 ## 1.5 Establish Functions
  Step 1: Prepare a list of design functions
