@@ -17,6 +17,40 @@
 | 9. |What is the colour of the machine should be? | silver | Objective |
 | 10. |What is the budget of machine? | Less than 3000/- | Constraint |
 | 11. |What is the duration of the machine should be worked? | It should work 2-3 hours continuously. | Constraint |
-| 12. |What other features are expected? | It should be clean and hygienic. | Function |
+| 12. |What other features are expected? | It should be clean and hygienic, It should be easily washable, It should give proper amount of food on the plate, It should indicate power supply, It should indicate completed process, It should hold all required ingredient, The food should be clean and it should ensure the placing the food correctly on the plate.  | Function |
+| 13. |Within how many days do you expect it to be ready? | Within 2-3 months. | Constraint |
+##  1.2 Basic survey and requirements
+            Table 2: Observation from a literature survey 
+| SI.No | Observation from Surveys | Requirements |
+|-------|--------------------------|--------------|
+| 1. |Weight of the machine | It should be easy to carry and transportable |
+| 2. |Cost | Machine should built with minimum budget |
+| 3. |Quantity of food prepare per minute | It should prepare 1-2 plates per minute |
+| 4. |Materials to be used | Materials used to build must be non toxic and light weight |
+
+##  1.3 Identifying Client's Objectives
+   Step 1:Prepare a list of design objectives
+            
+             Table 3: Objectives identified
+
+| SI.No | Objectives |
+|-------|------------|
+| 1. | Machine should be automatic. |
+| 2. | Machine should be portable. |
+| 3. | Machine should be hygienic. |
+| 4. | Machine should be User-friendly. |
+
+### Problem definition version 1.1 :- 
+  Design a automatic mixing machine 
+  which is able to do accurate and
+  hygienic mixing process, it should
+  be portable and User-friendly.
+
+## 1.4 Identify constraints
+   Step 1:Prepare a list of design constraints 
+
+            Table 4: Identified constraints
+| SI.No | Constraints |
+
                                            
                                          
