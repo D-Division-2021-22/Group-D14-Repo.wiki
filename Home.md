@@ -73,6 +73,20 @@ Design a automatic mixing machine, which is able to do accurate and hygienic mix
  Step 1: Prepare a list of design functions
 
             Table 5: Identified Functions
+| SI. No | Functions |
+|--------|-----------|
+| 1. | It should be clean and hygienic. |
+| 2. | It should be easily washable. |
+| 3. | It should give the proper amount of food on the plate. |
+| 4. | It should mix all ingredients equally. |
+| 5. | It indicate power supply. |
+| 6. | It indicate completed process. |
+| 7. | The food should be clean and it should ensure the placing he food correctly on plate. |
+| 8. | After completing of mixing it take plates automatically to pour the food. |
+| 9. | It take all ingredient proper amount for fixed plate. |
+| 10. | It transfer ingredient to mixing container. |
+| 11. | It should sense the stones, plastics etc present in the ingredients. |
+| 12. | It transfer food filled plates to out. | 
 
 
 
