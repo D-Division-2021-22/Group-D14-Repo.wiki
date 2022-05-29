@@ -89,9 +89,7 @@
 
 
 ### Problem definition version 1.3:-
-Design a automatic ,light weight mixing machine, which is able to do accurate and hygienic mixing process it should be portable and user friendly 
-machine must not exceed the volume 8 cubic feet, should be able to give food of 2 plates per minute. It should be built within a period of 2-3 months. 
-Budget to build should not exceed Rs.3000/- and it should work 2-3 hours continuously. Mixing should indicate the user after mixing process is completed. 
+
 
     
                                            
