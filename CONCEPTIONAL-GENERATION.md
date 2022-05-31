@@ -17,5 +17,6 @@
 
 
  ### Activity 2- Function Tree 
-      
+![function tree](https://user-images.githubusercontent.com/105410096/171226946-32791435-16ae-495f-a1f6-8ccdd61ff9e2.jpeg)
+
               
