@@ -1,0 +1,16 @@
+##  Functions from User and Designer Perspective
+### Activity no. 1
+| SI.No | Functions From Designer Perspective | Functions From User Perspective |
+|-------|-------------------------------------|---------------------------------|
+| 1. | It should be clean and hygienic. | Automatic mixing machine. |
+| 2. | It should be easily washable. | It should be stronger. |
+| 3. | It should give the proper amount of food on the plate. | It should have longer life cycle. |
+| 4. | It mix all ingredients equally. | It should quality. |
+| 5. | It indicate power supply. | It's cost should be cheaper. |
+| 6. | It indicate completed process. |
+| 7. | The food should be clean and it should ensure the placing the food correctly on plate. |
+| 8. | After completing of mixing it take plate automatically to pour the food. |
+| 9. | It take all ingredient proper amount for fixed plate. |
+| 10. | It transfer ingredient mixing container. |
+| 11. | It should sense the stones, plastics, etc present in the ingredients. |
+| 12. | It transfer food filled plates to out. |
