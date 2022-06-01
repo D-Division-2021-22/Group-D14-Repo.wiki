@@ -22,6 +22,8 @@
  ### Activity no. 3 - Morphological Chart
 | SI.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
-| 1. |
+| 1. | Ingredient Holder | ![image](https://user-images.githubusercontent.com/105410096/171452484-7ac6f773-aba6-4e17-9191-cf0f53139223.png) | ![image](https://user-images.githubusercontent.com/105410096/171452655-b77f33b8-9f20-4878-9243-5257ec199aa9.png) | ![image](https://user-images.githubusercontent.com/105410096/171452907-d7a097b9-8aa0-4923-9b04-5cc487aa91da.png) |![image](https://user-images.githubusercontent.com/105410096/171452791-92ea8f72-ff6b-4bb1-b3fe-6fa3a4de8858.png) | 
+
+
 
               
