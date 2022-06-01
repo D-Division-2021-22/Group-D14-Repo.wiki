@@ -24,6 +24,10 @@
 |-------|--------------|---------|---------|---------|---------|
 | 1. | Ingredient Holder | ![image](https://user-images.githubusercontent.com/105410096/171452484-7ac6f773-aba6-4e17-9191-cf0f53139223.png) | ![image](https://user-images.githubusercontent.com/105410096/171452655-b77f33b8-9f20-4878-9243-5257ec199aa9.png) | ![image](https://user-images.githubusercontent.com/105410096/171452907-d7a097b9-8aa0-4923-9b04-5cc487aa91da.png) |![image](https://user-images.githubusercontent.com/105410096/171452791-92ea8f72-ff6b-4bb1-b3fe-6fa3a4de8858.png) | 
 | 2. | Mixing container |![image](https://user-images.githubusercontent.com/105410096/171454390-0eb4ad93-68a7-48a7-a6ca-5afa29bc0e40.png)|![image](https://user-images.githubusercontent.com/105410096/171454508-3b959c22-c1d2-44b6-bbfb-7fda64ec372a.png)|![image](https://user-images.githubusercontent.com/105410096/171454649-2725e532-6df3-4880-b9c8-1af9590ae2e5.png)|![image](https://user-images.githubusercontent.com/105410096/171454859-52e03240-d72a-4f9b-8099-fef983704cae.png)|
+| 3. | Mixing blade | ![image](https://user-images.githubusercontent.com/105410096/171455052-154adbb7-3010-46c1-a5ce-17e8bfb98324.png)|![image](https://user-images.githubusercontent.com/105410096/171455161-25afce95-83df-48a4-bc6c-78f2219d1b6e.png)|![image](https://user-images.githubusercontent.com/105410096/171455252-2dfb73f5-a9f2-4d24-a6a0-6c5f49e5bbe1.png)|![image](https://user-images.githubusercontent.com/105410096/171455311-56f61149-e13e-4e55-83e4-db05c6179b05.png)|
+
+
+
 
 
 
