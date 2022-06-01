@@ -23,6 +23,11 @@
 | SI.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
 | 1. | Ingredient Holder | ![image](https://user-images.githubusercontent.com/105410096/171452484-7ac6f773-aba6-4e17-9191-cf0f53139223.png) | ![image](https://user-images.githubusercontent.com/105410096/171452655-b77f33b8-9f20-4878-9243-5257ec199aa9.png) | ![image](https://user-images.githubusercontent.com/105410096/171452907-d7a097b9-8aa0-4923-9b04-5cc487aa91da.png) |![image](https://user-images.githubusercontent.com/105410096/171452791-92ea8f72-ff6b-4bb1-b3fe-6fa3a4de8858.png) | 
+| 2. | Mixing container |![image](https://user-images.githubusercontent.com/105410096/171454390-0eb4ad93-68a7-48a7-a6ca-5afa29bc0e40.png)|![image](https://user-images.githubusercontent.com/105410096/171454508-3b959c22-c1d2-44b6-bbfb-7fda64ec372a.png)|![image](https://user-images.githubusercontent.com/105410096/171454649-2725e532-6df3-4880-b9c8-1af9590ae2e5.png)|![image](https://user-images.githubusercontent.com/105410096/171454859-52e03240-d72a-4f9b-8099-fef983704cae.png)|
+
+
+
+
 
 
 
