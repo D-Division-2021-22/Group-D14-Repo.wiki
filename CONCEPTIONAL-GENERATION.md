@@ -13,7 +13,7 @@
 | 9. | It take all ingredient proper amount for fixed plate. |
 | 10. | It transfer ingredient mixing container. |
 | 11. | It should sense the stones, plastics, etc present in the ingredients. |
-| 12. | It transfer food filled plates to out. |
+| 12. | It transfer food filled plates to out . |
 
 
  ### Activity no. 2 - Function Tree 
