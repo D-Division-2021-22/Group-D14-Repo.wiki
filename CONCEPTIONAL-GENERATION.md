@@ -19,7 +19,9 @@
 
 
  ### Activity no. 2 - Function Tree 
-![function tree](https://user-images.githubusercontent.com/105410096/171226946-32791435-16ae-495f-a1f6-8ccdd61ff9e2.jpeg)
+![shreya](https://user-images.githubusercontent.com/105410096/172016922-e87e5db2-e045-445c-b48d-f88d7d8fc29a.jpeg)|
+
+
 
  ### Activity no. 3 - Morphological Chart
 | SI.No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
