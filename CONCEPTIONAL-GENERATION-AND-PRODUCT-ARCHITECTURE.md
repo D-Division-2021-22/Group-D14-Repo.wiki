@@ -32,11 +32,17 @@
 | 4. | Indication | ![image](https://user-images.githubusercontent.com/105410096/171455552-6c4d237e-696a-4dd1-ab84-38c4214c4839.png)|![image](https://user-images.githubusercontent.com/105410096/171455629-fe82cb30-46c3-4e45-944a-ff9f7ad82cac.png)|![image](https://user-images.githubusercontent.com/105410096/171455712-0bd17b05-4482-4136-9ba9-cd2f461fa48e.png)|![image](https://user-images.githubusercontent.com/105410096/171455771-9ec0b8e0-ec3e-4e39-a56a-6c8d5bfbaade.png)|
 | 5. | Plates with spoons | ![image](https://user-images.githubusercontent.com/105410096/171457775-933548c4-9a00-475c-be3d-c8b43e56eba2.png)|![image](https://user-images.githubusercontent.com/105410096/171457848-34d0f66f-5d3c-47b5-8d97-3870746a40c5.png)|![image](https://user-images.githubusercontent.com/105410096/171457933-acbd7b68-e814-44e2-a3dc-68fa1c83a22f.png)|![image](https://user-images.githubusercontent.com/105410096/171458444-804f621a-db12-4336-9156-f6396a7976e2.png)|
 
+## Function clustering
+![clustering](https://user-images.githubusercontent.com/105410096/172060584-428fbd12-9826-448a-9cba-0c262059ff72.jpeg)
+
+
 
 ## Design Idea 
 | SI.No | Idea 1 | Idea 2 | Idea 3 |
 |-------|--------|--------|--------| 
 | 1. | ![image](https://user-images.githubusercontent.com/105410096/171464074-2928ea79-9e26-48e4-94ed-a52307fb0606.png) |
+
+
 
 
 
