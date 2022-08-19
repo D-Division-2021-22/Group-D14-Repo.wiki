@@ -1,3 +1,4 @@
 # Virtual Design
-![final modle](https://user-images.githubusercontent.com/105410011/182120675-7f2bb553-fe27-45fc-b7d7-768f07d38608.png)
-![Final model 2](https://user-images.githubusercontent.com/105410011/182120741-37a61d61-72a1-4045-bb98-10cf926d0774.png)
+![suppi1](https://user-images.githubusercontent.com/105410096/185624564-de2bc2fd-36ba-4601-baf3-bcf5682cfe84.jpeg)
+![suppi2](https://user-images.githubusercontent.com/105410096/185624734-4c9d5711-ab21-4c2c-8d89-b924f4cf7fc7.jpeg)
+
